@@ -1,0 +1,18 @@
+---
+// Cloudflare Pages serves dist/404.html with a 404 status for any path that isn't a page.
+// Without this file Pages treats the site as a single-page app and answers 200 with the homepage.
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout title="Page not found · Attestloop" description="There's no page at this address.">
+  <article class="writeup">
+    <header class="writeup-header">
+      <p class="writeup-status">404</p>
+      <h1 class="writeup-title">Page not found</h1>
+      <p class="writeup-subtitle">There's no page at this address. It may have moved, or the link may be mistyped.</p>
+    </header>
+    <footer class="writeup-footer">
+      <a href="/" class="writeup-back">← Back to home</a>
+    </footer>
+  </article>
+</BaseLayout>
